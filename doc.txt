@@ -1,0 +1,23 @@
+https://github.com/orgs/Java-Techie-jt/repositories?q=soap
+
+
+open in chrome browser:
+http://localhost:8080/ws/loanEligibility.wsdl
+
+ SOAP Client:
+Go to resource dir 
+   create a folder wsdl
+       cerate a fie inside the wsdl folder
+           loanEligibility.wsdl
+
+
+copy the contect from loanEligibility.wsdl(provider soap service) and paste in the fle created in wsdl folder
+
+
+{
+  "customerName": "User1",
+  "age": 45,
+  "yearlyIncome": 400000,
+  "cibilScore": 700,
+  "employmentMode": "Govt"
+}
